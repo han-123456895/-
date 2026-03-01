@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="韩佳宝 - 大数据技术实习生 | 个人简历">
+    <title>韩佳宝 | 大数据技术实习生</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- 导航栏 -->
+    <header class="header">
+        <nav class="nav container">
+            <a href="#" class="nav__logo">韩佳宝</a>
+            <ul class="nav__menu">
+                <li><a href="#home" class="nav__link">首页</a></li>
+                <li><a href="#about" class="nav__link">关于我</a></li>
+                <li><a href="#skills" class="nav__link">技术能力</a></li>
+                <li><a href="#projects" class="nav__link">项目</a></li>
+                <li><a href="#contact" class="nav__link">联系</a></li>
+            </ul>
+            <button class="theme-toggle" id="themeToggle" aria-label="切换主题">
+                <span class="theme-icon sun">☀️</span>
+                <span class="theme-icon moon">🌙</span>
+            </button>
+            <button class="nav__toggle" id="navToggle" aria-label="切换菜单">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </nav>
+    </header>
+
+    <main>
+        <!-- 个人信息 / 首页 -->
+        <section id="home" class="hero">
+            <div class="container hero__content">
+                <div class="hero__text">
+                    <h1 class="hero__title">你好，我是 <span class="highlight">韩佳宝</span></h1>
+                    <p class="hero__subtitle">求职意向：大数据技术实习生</p>
+                    <p class="hero__desc">掌握 Python、SQL、Hadoop/Spark 等大数据技术，熟练进行数据清洗、分析与可视化，熟悉 Linux 运维与 Web 开发基础</p>
+                    <div class="hero__buttons">
+                        <a href="#projects" class="btn btn-primary">查看项目</a>
+                        <a href="#contact" class="btn btn-secondary">联系我</a>
+                    </div>
+                </div>
+                <div class="hero__avatar">
+                    <div class="avatar-placeholder">
+                        <span>韩</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 关于我 -->
+        <section id="about" class="about section">
+            <div class="container">
+                <h2 class="section__title">关于我</h2>
+                <div class="about__content">
+                    <div class="about__text">
+                        <p><strong>大数据开发核心技能：</strong>Python 编程、数据库原理、数据挖掘、Hadoop 与 Spark 框架、数据可视化（Tableau/Power BI）等。通过课程项目实践，熟练运用 Python、SQL 进行数据清洗与分析，熟悉 Hadoop/Spark 生态系统及 ETL 流程。</p>
+                        <p><strong>技能专长：</strong>编程语言（Python、Java、SQL）、大数据技术（Hadoop）、数据库（MySQL、NoSQL）、Linux 基础操作、网络基础知识，熟悉各种电脑办公软件及 HTML 与 CSS。</p>
+                        <p><strong>开发与运维工具：</strong>熟悉 Linux 系统运维及 Shell 脚本编写，掌握 Anaconda 环境管理，熟悉 HTML 基础与 JavaScript 框架。</p>
+                    </div>
+                    <div class="about__info">
+                        <div class="info-card">
+                            <span class="info-label">求职意向</span>
+                            <span class="info-value">大数据技术实习生</span>
+                        </div>
+                        <div class="info-card">
+                            <span class="info-label">邮箱</span>
+                            <span class="info-value">1972894203@qq.com</span>
+                        </div>
+                        <div class="info-card">
+                            <span class="info-label">电话</span>
+                            <span class="info-value">(+86) 18348655257</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 技能进度条 -->
+        <section id="skills" class="skills section">
+            <div class="container">
+                <h2 class="section__title">技术能力</h2>
+                <div class="skills__grid">
+                    <div class="skill-item">
+                        <div class="skill__header">
+                            <span class="skill__name">Python</span>
+                            <span class="skill__percent">85%</span>
+                        </div>
+                        <div class="skill__bar">
+                            <div class="skill__progress" data-progress="85"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill__header">
+                            <span class="skill__name">SQL / 数据库</span>
+                            <span class="skill__percent">80%</span>
+                        </div>
+                        <div class="skill__bar">
+                            <div class="skill__progress" data-progress="80"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill__header">
+                            <span class="skill__name">Hadoop / Spark</span>
+                            <span class="skill__percent">75%</span>
+                        </div>
+                        <div class="skill__bar">
+                            <div class="skill__progress" data-progress="75"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill__header">
+                            <span class="skill__name">数据可视化</span>
+                            <span class="skill__percent">75%</span>
+                        </div>
+                        <div class="skill__bar">
+                            <div class="skill__progress" data-progress="75"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill__header">
+                            <span class="skill__name">Java</span>
+                            <span class="skill__percent">70%</span>
+                        </div>
+                        <div class="skill__bar">
+                            <div class="skill__progress" data-progress="70"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill__header">
+                            <span class="skill__name">Linux / Shell</span>
+                            <span class="skill__percent">70%</span>
+                        </div>
+                        <div class="skill__bar">
+                            <div class="skill__progress" data-progress="70"></div>
+                        </div>
+                    </div>
+                    <div class="skill-item">
+                        <div class="skill__header">
+                            <span class="skill__name">HTML / CSS / JavaScript</span>
+                            <span class="skill__percent">65%</span>
+                        </div>
+                        <div class="skill__bar">
+                            <div class="skill__progress" data-progress="65"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 项目展示 -->
+        <section id="projects" class="projects section">
+            <div class="container">
+                <h2 class="section__title">项目经验</h2>
+                <div class="projects__grid">
+                    <article class="project-card">
+                        <a href="todo-list.html" class="project__link">
+                            <div class="project__image">
+                                <div class="project-placeholder">页面结构</div>
+                            </div>
+                            <div class="project__content">
+                                <h3 class="project__title">页面结构设计</h3>
+                                <p class="project__desc">使用 HTML、CSS、JavaScript 实现响应式页面结构，包含待办清单、暗黑模式、本地存储等交互功能。</p>
+                                <div class="project__tags">
+                                    <span>HTML</span>
+                                    <span>CSS</span>
+                                    <span>JavaScript</span>
+                                </div>
+                                <span class="project__demo">查看演示 →</span>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="project-card">
+                        <a href="placeholder.html" class="project__link">
+                            <div class="project__image">
+                                <div class="project-placeholder">敬请期待</div>
+                            </div>
+                            <div class="project__content">
+                                <h3 class="project__title">项目待添加</h3>
+                                <p class="project__desc">项目描述待补充。</p>
+                                <div class="project__tags">
+                                    <span>待定</span>
+                                </div>
+                                <span class="project__demo">查看演示 →</span>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="project-card">
+                        <a href="placeholder.html" class="project__link">
+                            <div class="project__image">
+                                <div class="project-placeholder">敬请期待</div>
+                            </div>
+                            <div class="project__content">
+                                <h3 class="project__title">项目待添加</h3>
+                                <p class="project__desc">项目描述待补充。</p>
+                                <div class="project__tags">
+                                    <span>待定</span>
+                                </div>
+                                <span class="project__demo">查看演示 →</span>
+                            </div>
+                        </a>
+                    </article>
+                    <article class="project-card">
+                        <a href="placeholder.html" class="project__link">
+                            <div class="project__image">
+                                <div class="project-placeholder">敬请期待</div>
+                            </div>
+                            <div class="project__content">
+                                <h3 class="project__title">项目待添加</h3>
+                                <p class="project__desc">项目描述待补充。</p>
+                                <div class="project__tags">
+                                    <span>待定</span>
+                                </div>
+                                <span class="project__demo">查看演示 →</span>
+                            </div>
+                        </a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- 联系表单 -->
+        <section id="contact" class="contact section">
+            <div class="container">
+                <h2 class="section__title">联系我</h2>
+                <form class="contact__form" id="contactForm" novalidate>
+                    <div class="form-group">
+                        <label for="name">姓名 <span class="required">*</span></label>
+                        <input type="text" id="name" name="name" placeholder="请输入您的姓名" required>
+                        <span class="form-error" id="nameError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">邮箱 <span class="required">*</span></label>
+                        <input type="email" id="email" name="email" placeholder="请输入您的邮箱" required>
+                        <span class="form-error" id="emailError"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">留言 <span class="required">*</span></label>
+                        <textarea id="message" name="message" rows="5" placeholder="请输入您的留言" required></textarea>
+                        <span class="form-error" id="messageError"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-full">发送消息</button>
+                </form>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <p class="footer__copyright">© 2025 韩佳宝. 保留所有权利.</p>
+                <div class="footer__links">
+                    <a href="#" aria-label="GitHub">GitHub</a>
+                    <a href="#" aria-label="LinkedIn">LinkedIn</a>
+                    <a href="#" aria-label="微博">微博</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="main.js"></script>
+</body>
+</html>
